@@ -11,3 +11,5 @@ This project analyzes student academic performance.
 ## Technology
 - Python
 - Git and GitHub
+## Project Objective
+To analyze student marks and identify academic performance using data analysis.
